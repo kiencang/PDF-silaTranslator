@@ -9,6 +9,10 @@ Riêng chỉ sửa nhỏ giao diện mà không động đến logic dịch thu�
 
 Ví dụ 1.0.19.i nghĩa là phiên bản này có lõi giống y phiên bản 1.0.19, chỉ có giao diện người dùng là chỉnh sửa nhỏ.
 
+## [1.0.105] - 2026-12-05
+### Fixed
+- Cập nhật các SI (phần ví dụ, phần quy cách đổi đơn vị, phần các từ mang tính khẳng định, phủ định);
+
 ## [1.0.104] - 2026-11-09
 ### Fixed
 - Chuyển sang thống nhất sử dụng thư viện idb để quản lý IndexedDB thay vì cả mã thuần;
